@@ -65,7 +65,7 @@ const date = dateValue instanceof Date ? dateValue : new Date(dateValue);
 ```
 
 The `d` name does not describe the Date value clearly. `date` makes the value
-easier to recognize
+easier to recognize.
 
 ```javascript title="Name lookup accumulators clearly"
 // Incorrect
@@ -325,7 +325,7 @@ documented.
 retryCount += 1;
 
 // Correct
-// This count limits retries after a transient Cityworks response.
+// This count limits retries after a transient API response.
 retryCount += 1;
 ```
 
@@ -389,25 +389,23 @@ error when they are missing. The `if` block handles a missing token as a
 meaningful failure. Do not return a fallback token or continue authentication
 after this check fails.
 
-```javascript title="Distinguish undefined and null timeout values"
-const DEFAULT_TIMEOUT_MS = 5000;
-
+```javascript title="Distinguish undefined and null filter values"
 // Incorrect
-function getTimeoutMs(options) {
-  return options.timeoutMs ?? DEFAULT_TIMEOUT_MS;
+function getWardFilter(options) {
+  return options.ward ?? ALL_WARDS;
 }
 
 // Correct
-function getTimeoutMs(options) {
-  if (options.timeoutMs === undefined) {
-    return DEFAULT_TIMEOUT_MS;
+function getWardFilter(options) {
+  if (options.ward === undefined) {
+    return ALL_WARDS;
   }
 
-  if (options.timeoutMs === null) {
-    return Infinity;
+  if (options.ward === null) {
+    return UNASSIGNED_WARD;
   }
 
-  return options.timeoutMs;
+  return options.ward;
 }
 ```
 
@@ -450,15 +448,15 @@ URLs.
 Read configuration from the environment and validate required values before
 creating clients.
 
-```javascript title="Validate a required Cityworks base URL"
+```javascript title="Validate a required API base URL"
 // Incorrect
-const baseUrl = process.env.CITYWORKS_BASE_URL || "https://production.example";
+const baseUrl = process.env.API_BASE_URL || "https://production.example";
 
 // Correct
-const baseUrl = process.env.CITYWORKS_BASE_URL;
+const baseUrl = process.env.API_BASE_URL;
 if (!baseUrl) {
   throw new CustomError(
-    "CITYWORKS_BASE_URL is not defined",
+    "API_BASE_URL is not defined",
     "CONFIGURATION_ERROR",
   );
 }
@@ -469,7 +467,7 @@ const axiosInstance = axios.create({
 ```
 
 The incorrect example silently supplies a production URL. The correct example
-uses `CustomError` when `CITYWORKS_BASE_URL` is missing and
+uses `CustomError` when `API_BASE_URL` is missing and
 passes the validated value to Axios as `baseURL`.
 
 ### Validate numeric environment values
