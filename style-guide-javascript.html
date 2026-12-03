@@ -66,7 +66,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#style-guides-javascript" class="md-skip">
+        <a href="#javascript-style-guide" class="md-skip">
           Skip to content
         </a>
       
@@ -361,6 +361,19 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    JavaScript
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="style-guide-javascript.html" class="md-nav__link md-nav__link--active">
         
   
@@ -372,6 +385,481 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#general-javascript-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      General JavaScript Guidelines
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="General JavaScript Guidelines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#prefer-straightforward-control-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prefer straightforward control flow
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-the-projects-configured-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use the project's configured tools
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#naming-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Naming Conventions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Naming Conventions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-descriptive-names" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use descriptive names
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-camelcase-for-variables-and-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use camelCase for variables and functions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-descriptive-names-for-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use descriptive names for functions
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-and-constants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variables and Constants
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Variables and Constants">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-const-unless-a-binding-must-be-reassigned" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use const unless a binding must be reassigned
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#functions-and-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      Functions and Methods
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Functions and Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#keep-each-function-focused" class="md-nav__link">
+    <span class="md-ellipsis">
+      Keep each function focused
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#objects-and-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      Objects and Arrays
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Objects and Arrays">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#destructure-values-when-it-improves-clarity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Destructure values when it improves clarity
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conditional-statements-and-loops" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conditional Statements and Loops
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Conditional Statements and Loops">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-braces-for-conditional-branches" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use braces for conditional branches
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choose-the-loop-that-matches-the-task" class="md-nav__link">
+    <span class="md-ellipsis">
+      Choose the loop that matches the task
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asynchronous-javascript" class="md-nav__link">
+    <span class="md-ellipsis">
+      Asynchronous JavaScript
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Asynchronous JavaScript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-asyncawait-for-sequential-asynchronous-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use async/await for sequential asynchronous work
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run-independent-asynchronous-work-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      Run independent asynchronous work together
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#error-handling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Error Handling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Error Handling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-not-silently-discard-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Do not silently discard errors
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#imports-and-exports" class="md-nav__link">
+    <span class="md-ellipsis">
+      Imports and Exports
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Imports and Exports">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dont-mix-commonjs-and-es-module-styles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Don't mix CommonJS and ES module styles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comments-and-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comments and Documentation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comments and Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#explain-intent-not-the-obvious" class="md-nav__link">
+    <span class="md-ellipsis">
+      Explain intent, not the obvious
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#logging-and-debugging" class="md-nav__link">
+    <span class="md-ellipsis">
+      Logging and Debugging
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Logging and Debugging">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-the-configured-logger-for-operational-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use the configured logger for operational messages
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#null-undefined-and-optional-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Null, Undefined, and Optional Values
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Null, Undefined, and Optional Values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-optional-chaining-and-nullish-coalescing-for-optional-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use optional chaining and nullish coalescing for optional values
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-reusability-and-maintainability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Code Reusability and Maintainability
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Code Reusability and Maintainability">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#keep-responsibilities-in-the-appropriate-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      Keep responsibilities in the appropriate module
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api-integrations-and-http-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      API Integrations and HTTP Requests
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="API Integrations and HTTP Requests">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configure-http-requests-explicitly" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configure HTTP requests explicitly
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuration-and-environment-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configuration and Environment Variables
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configuration and Environment Variables">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#validate-configuration-before-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      Validate configuration before use
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#validate-numeric-environment-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Validate numeric environment values
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#testing-and-test-automation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Testing and Test Automation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Testing and Test Automation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mock-external-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mock external dependencies
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#test-observable-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      Test observable behavior
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -633,6 +1121,470 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#general-javascript-guidelines" class="md-nav__link">
+    <span class="md-ellipsis">
+      General JavaScript Guidelines
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="General JavaScript Guidelines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#prefer-straightforward-control-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prefer straightforward control flow
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-the-projects-configured-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use the project's configured tools
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#naming-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Naming Conventions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Naming Conventions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-descriptive-names" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use descriptive names
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-camelcase-for-variables-and-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use camelCase for variables and functions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-descriptive-names-for-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use descriptive names for functions
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-and-constants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variables and Constants
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Variables and Constants">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-const-unless-a-binding-must-be-reassigned" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use const unless a binding must be reassigned
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#functions-and-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      Functions and Methods
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Functions and Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#keep-each-function-focused" class="md-nav__link">
+    <span class="md-ellipsis">
+      Keep each function focused
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#objects-and-arrays" class="md-nav__link">
+    <span class="md-ellipsis">
+      Objects and Arrays
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Objects and Arrays">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#destructure-values-when-it-improves-clarity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Destructure values when it improves clarity
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conditional-statements-and-loops" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conditional Statements and Loops
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Conditional Statements and Loops">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-braces-for-conditional-branches" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use braces for conditional branches
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choose-the-loop-that-matches-the-task" class="md-nav__link">
+    <span class="md-ellipsis">
+      Choose the loop that matches the task
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asynchronous-javascript" class="md-nav__link">
+    <span class="md-ellipsis">
+      Asynchronous JavaScript
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Asynchronous JavaScript">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-asyncawait-for-sequential-asynchronous-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use async/await for sequential asynchronous work
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run-independent-asynchronous-work-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      Run independent asynchronous work together
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#error-handling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Error Handling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Error Handling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-not-silently-discard-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Do not silently discard errors
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#imports-and-exports" class="md-nav__link">
+    <span class="md-ellipsis">
+      Imports and Exports
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Imports and Exports">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dont-mix-commonjs-and-es-module-styles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Don't mix CommonJS and ES module styles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comments-and-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comments and Documentation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comments and Documentation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#explain-intent-not-the-obvious" class="md-nav__link">
+    <span class="md-ellipsis">
+      Explain intent, not the obvious
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#logging-and-debugging" class="md-nav__link">
+    <span class="md-ellipsis">
+      Logging and Debugging
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Logging and Debugging">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-the-configured-logger-for-operational-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use the configured logger for operational messages
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#null-undefined-and-optional-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Null, Undefined, and Optional Values
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Null, Undefined, and Optional Values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-optional-chaining-and-nullish-coalescing-for-optional-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Use optional chaining and nullish coalescing for optional values
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-reusability-and-maintainability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Code Reusability and Maintainability
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Code Reusability and Maintainability">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#keep-responsibilities-in-the-appropriate-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      Keep responsibilities in the appropriate module
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api-integrations-and-http-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      API Integrations and HTTP Requests
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="API Integrations and HTTP Requests">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configure-http-requests-explicitly" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configure HTTP requests explicitly
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuration-and-environment-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configuration and Environment Variables
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Configuration and Environment Variables">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#validate-configuration-before-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      Validate configuration before use
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#validate-numeric-environment-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Validate numeric environment values
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#testing-and-test-automation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Testing and Test Automation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Testing and Test Automation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mock-external-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mock external dependencies
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#test-observable-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      Test observable behavior
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -650,12 +1602,402 @@
   
 
 
-<h1 id="style-guides-javascript">Style Guides : JavaScript</h1>
-<div class="admonition info">
-<p class="admonition-title">Section in progress</p>
-<p>Our devs are working hard to create content for this section!
-Please check back soon for updates.</p>
-</div>
+<h1 id="javascript-style-guide">JavaScript Style Guide</h1>
+<h2 id="introduction">Introduction</h2>
+<p>This guide recommends consistent JavaScript practices. Follow the existing
+style when editing an established module; use the recommendations below for
+new code.</p>
+<h2 id="general-javascript-guidelines">General JavaScript Guidelines</h2>
+<h3 id="prefer-straightforward-control-flow">Prefer straightforward control flow</h3>
+<p>Write logic that reads top to bottom. Handle invalid or exceptional cases early
+with guard clauses, and prefer explicit if/else branches over nested ternaries
+or deeply nested conditions.</p>
+<div class="language-javascript highlight"><span class="filename">Use an explicit branch for address unit lookup</span><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">startUnitSearch</span><span class="w"> </span><span class="o">=</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nx">suffixIdx</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nx">suffixIdx</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="nx">typeIdx</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nx">typeIdx</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="nx">idx</span><span class="p">;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="c1">// Correct</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="kd">let</span><span class="w"> </span><span class="nx">startUnitSearch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">idx</span><span class="p">;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">suffixIdx</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">  </span><span class="nx">startUnitSearch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">suffixIdx</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">typeIdx</span><span class="w"> </span><span class="o">!==</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">  </span><span class="nx">startUnitSearch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">typeIdx</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>The nested ternary contains two decisions in a compact expression. The explicit
+branches show each address fallback in sequence, making the unit lookup easier
+to understand and change.</p>
+<h3 id="use-the-projects-configured-tools">Use the project's configured tools</h3>
+<p>Run the project's configured lint and test commands, and follow its formatting
+and enforcement rules.</p>
+<h2 id="naming-conventions">Naming Conventions</h2>
+<h3 id="use-descriptive-names">Use descriptive names</h3>
+<p>Choose names that describe the data they contain. Descriptive names make
+request parameters and helper variables easier to understand without searching
+for their surrounding context.</p>
+<div class="language-javascript highlight"><span class="filename">Name request values after the data they contain</span><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">.</span><span class="nx">parcelId</span><span class="p">;</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">parcelId</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">;</span>
+</span></code></pre></div>
+<p>The <code>p</code> name does not explain that the value is a parcel ID. The destructured
+name in the correct example immediately identifies the data.</p>
+<div class="language-javascript highlight"><span class="filename">Name date values clearly</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">dateValue</span><span class="w"> </span><span class="ow">instanceof</span><span class="w"> </span><span class="nb">Date</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nx">dateValue</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">(</span><span class="nx">dateValue</span><span class="p">);</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">dateValue</span><span class="w"> </span><span class="ow">instanceof</span><span class="w"> </span><span class="nb">Date</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nx">dateValue</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">(</span><span class="nx">dateValue</span><span class="p">);</span>
+</span></code></pre></div>
+<p>The <code>d</code> name does not describe the Date value clearly. <code>date</code> makes the value
+easier to recognize.</p>
+<div class="language-javascript highlight"><span class="filename">Name lookup accumulators clearly</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">ward</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nx">dict</span><span class="p">[</span><span class="nx">nhdNum</span><span class="p">].</span><span class="nx">push</span><span class="p">(</span><span class="nx">ward</span><span class="p">);</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="p">}</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">ward</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">  </span><span class="nx">neighborhoodLookup</span><span class="p">[</span><span class="nx">nhdNum</span><span class="p">].</span><span class="nx">push</span><span class="p">(</span><span class="nx">ward</span><span class="p">);</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>The <code>dict</code> accumulator does not state which data it contains.
+<code>neighborhoodLookup</code> identifies the accumulated object and makes the ward
+mapping easier to follow.</p>
+<h3 id="use-camelcase-for-variables-and-functions">Use camelCase for variables and functions</h3>
+<p>Use <code>camelCase</code> for variables, parameters, and function names. Use <code>PascalCase</code>
+for class names and <code>UPPER_SNAKE_CASE</code> for fixed constants shared as
+configuration.</p>
+<div class="language-javascript highlight"><span class="filename">Name identifiers consistently</span><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">ParcelID</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;12345&quot;</span><span class="p">;</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="kd">function</span><span class="w"> </span><span class="nx">GetParcel</span><span class="p">()</span><span class="w"> </span><span class="p">{}</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="kd">class</span><span class="w"> </span><span class="nx">customError</span><span class="w"> </span><span class="k">extends</span><span class="w"> </span><span class="ne">Error</span><span class="w"> </span><span class="p">{}</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="kd">const</span><span class="w"> </span><span class="nx">parcelId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;12345&quot;</span><span class="p">;</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="kd">function</span><span class="w"> </span><span class="nx">getParcel</span><span class="p">()</span><span class="w"> </span><span class="p">{}</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="kd">class</span><span class="w"> </span><span class="nx">CustomError</span><span class="w"> </span><span class="k">extends</span><span class="w"> </span><span class="ne">Error</span><span class="w"> </span><span class="p">{}</span>
+</span></code></pre></div>
+<p>Preserve the capitalization of fields received from external services when
+their names are part of that service's contract.</p>
+<h3 id="use-descriptive-names-for-functions">Use descriptive names for functions</h3>
+<p>Name a function for the action or result it represents. A specific name makes
+its purpose clear when it is called elsewhere in the code.</p>
+<div class="language-javascript highlight"><span class="filename">Name parcel helpers clearly</span><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1">// Correct</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kd">function</span><span class="w"> </span><span class="nx">parseParcelId</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span><span class="c1">// Filter and validate the parcel ID.</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="p">}</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getNeighborhoodName</span><span class="p">(</span><span class="nx">neighborhoodNumber</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">  </span><span class="c1">// Retrieve the neighborhood name.</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="p">}</span>
+</span></code></pre></div>
+<p><code>parseParcelId</code> clearly describes a parcel ID parsing operation, and
+<code>getNeighborhoodName</code> identifies both the action and the neighborhood input.</p>
+<h2 id="variables-and-constants">Variables and Constants</h2>
+<h3 id="use-const-unless-a-binding-must-be-reassigned">Use <code>const</code> unless a binding must be reassigned</h3>
+<p>Use <code>const</code> for bindings that do not change and <code>let</code> for values that must be
+reassigned. Do not use <code>var</code> in new code.</p>
+<div class="language-javascript highlight"><span class="filename">Choose the narrowest declaration</span><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1">// Avoid var in new code. Use const or let instead.</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">parcelId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;12345&quot;</span><span class="p">;</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="kd">let</span><span class="w"> </span><span class="nx">attempt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
+</span></code></pre></div>
+<p>For values that do not change, use <code>const</code>:</p>
+<div class="language-javascript highlight"><span class="filename">Keep fixed values constant</span><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kd">let</span><span class="w"> </span><span class="nx">requestTimeout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">120000</span><span class="p">;</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">REQUEST_TIMEOUT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">120000</span><span class="p">;</span>
+</span></code></pre></div>
+<p>Use uppercase names for fixed configuration constants; use <code>camelCase</code> for
+ordinary local values.</p>
+<h2 id="functions-and-methods">Functions and Methods</h2>
+<h3 id="keep-each-function-focused">Keep each function focused</h3>
+<p>Give each function one clear responsibility. A function may coordinate multiple
+steps toward the same result, but unrelated tasks or independent reasons to
+change can indicate that responsibilities should be separated into helpers.</p>
+<h2 id="objects-and-arrays">Objects and Arrays</h2>
+<h3 id="destructure-values-when-it-improves-clarity">Destructure values when it improves clarity</h3>
+<p>Destructure commonly used properties rather than repeating long property paths.</p>
+<div class="language-javascript highlight"><span class="filename">Destructure commonly used properties</span><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">parcelIdFromParams</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">.</span><span class="nx">parcelId</span><span class="p">;</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="kd">const</span><span class="w"> </span><span class="nx">wardFromParams</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">.</span><span class="nx">ward</span><span class="p">;</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="c1">// Correct</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">parcelId</span><span class="p">,</span><span class="w"> </span><span class="nx">ward</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">;</span>
+</span></code></pre></div>
+<h2 id="conditional-statements-and-loops">Conditional Statements and Loops</h2>
+<h3 id="use-braces-for-conditional-branches">Use braces for conditional branches</h3>
+<p>Braces make branch boundaries clear and reduce mistakes when code changes.
+Use guard clauses to handle invalid or exceptional cases early.</p>
+<div class="language-javascript highlight"><span class="filename">Make conditional branches explicit</span><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="kd">function</span><span class="w"> </span><span class="nx">getParcelOrNullWithoutBraces</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">parcelId</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="p">}</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="kd">function</span><span class="w"> </span><span class="nx">getParcelOrNullWithBraces</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">parcelId</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-9-9"><a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+</span><span id="__span-9-10"><a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-9-11"><a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a><span class="p">}</span>
+</span></code></pre></div>
+<h3 id="choose-the-loop-that-matches-the-task">Choose the loop that matches the task</h3>
+<p>Use <code>for...of</code> when processing each item in a collection. Use an indexed loop
+when the index itself is needed, such as when processing fixed-size batches.</p>
+<div class="language-javascript highlight"><span class="filename">Iterate over collection values</span><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">let</span><span class="w"> </span><span class="nx">index</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span><span class="w"> </span><span class="nx">index</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">parcelIds</span><span class="p">.</span><span class="nx">length</span><span class="p">;</span><span class="w"> </span><span class="nx">index</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">  </span><span class="nx">loadParcel</span><span class="p">(</span><span class="nx">parcelIds</span><span class="p">[</span><span class="nx">index</span><span class="p">]);</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="p">}</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">const</span><span class="w"> </span><span class="nx">parcelId</span><span class="w"> </span><span class="k">of</span><span class="w"> </span><span class="nx">parcelIds</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="w">  </span><span class="nx">loadParcel</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">);</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="p">}</span>
+</span></code></pre></div>
+<h2 id="asynchronous-javascript">Asynchronous JavaScript</h2>
+<h3 id="use-asyncawait-for-sequential-asynchronous-work">Use <code>async</code>/<code>await</code> for sequential asynchronous work</h3>
+<p>Await a promise when its result is needed before continuing, and return a
+promise when the caller should handle it.</p>
+<div class="language-javascript highlight"><span class="filename">Wait for the asynchronous result</span><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getParcelWithoutAwait</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">parcel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">parcelRepository</span><span class="p">.</span><span class="nx">findById</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">);</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">parcel</span><span class="p">.</span><span class="nx">id</span><span class="p">;</span>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="p">}</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="c1">// Correct</span>
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getParcelWithAwait</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">parcel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">parcelRepository</span><span class="p">.</span><span class="nx">findById</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">);</span>
+</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">parcel</span><span class="p">.</span><span class="nx">id</span><span class="p">;</span>
+</span><span id="__span-11-11"><a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="p">}</span>
+</span></code></pre></div>
+<h3 id="run-independent-asynchronous-work-together">Run independent asynchronous work together</h3>
+<p>When multiple requests do not depend on one another, use <code>Promise.all</code> rather
+than waiting for each request in sequence.</p>
+<div class="language-javascript highlight"><span class="filename">Run independent requests in parallel</span><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">loadSequentially</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">parcel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getParcel</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">);</span>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">neighborhood</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getNeighborhood</span><span class="p">(</span><span class="nx">neighborhoodId</span><span class="p">);</span>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="p">}</span>
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="c1">// Correct</span>
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">loadInParallel</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">parcel</span><span class="p">,</span><span class="w"> </span><span class="nx">neighborhood</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nb">Promise</span><span class="p">.</span><span class="nx">all</span><span class="p">([</span>
+</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="w">    </span><span class="nx">getParcel</span><span class="p">(</span><span class="nx">parcelId</span><span class="p">),</span>
+</span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a><span class="w">    </span><span class="nx">getNeighborhood</span><span class="p">(</span><span class="nx">neighborhoodId</span><span class="p">),</span>
+</span><span id="__span-12-12"><a id="__codelineno-12-12" name="__codelineno-12-12" href="#__codelineno-12-12"></a><span class="w">  </span><span class="p">]);</span>
+</span><span id="__span-12-13"><a id="__codelineno-12-13" name="__codelineno-12-13" href="#__codelineno-12-13"></a><span class="p">}</span>
+</span></code></pre></div>
+<h2 id="error-handling">Error Handling</h2>
+<h3 id="do-not-silently-discard-errors">Do not silently discard errors</h3>
+<p>Propagate errors to the established error handler unless the current layer can
+recover or provide a meaningful fallback. API route handlers commonly forward
+errors with <code>next(error)</code>.</p>
+<div class="language-javascript highlight"><span class="filename">Forward errors to the handler</span><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getParcelHandlerWithoutErrorHandling</span><span class="p">(</span><span class="nx">req</span><span class="p">,</span><span class="w"> </span><span class="nx">res</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">  </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">parcel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getParcel</span><span class="p">(</span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">.</span><span class="nx">parcelId</span><span class="p">);</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">    </span><span class="nx">res</span><span class="p">.</span><span class="nx">json</span><span class="p">(</span><span class="nx">parcel</span><span class="p">);</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">    </span><span class="nx">res</span><span class="p">.</span><span class="nx">json</span><span class="p">(</span><span class="kc">null</span><span class="p">);</span>
+</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="p">}</span>
+</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>
+</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a><span class="c1">// Correct</span>
+</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getParcelHandlerWithErrorHandling</span><span class="p">(</span><span class="nx">req</span><span class="p">,</span><span class="w"> </span><span class="nx">res</span><span class="p">,</span><span class="w"> </span><span class="nx">next</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="w">  </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-13-14"><a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a><span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">parcel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getParcel</span><span class="p">(</span><span class="nx">req</span><span class="p">.</span><span class="nx">params</span><span class="p">.</span><span class="nx">parcelId</span><span class="p">);</span>
+</span><span id="__span-13-15"><a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a><span class="w">    </span><span class="nx">res</span><span class="p">.</span><span class="nx">json</span><span class="p">(</span><span class="nx">parcel</span><span class="p">);</span>
+</span><span id="__span-13-16"><a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a><span class="w">  </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-13-17"><a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a><span class="w">    </span><span class="nx">next</span><span class="p">(</span><span class="nx">error</span><span class="p">);</span>
+</span><span id="__span-13-18"><a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-13-19"><a id="__codelineno-13-19" name="__codelineno-13-19" href="#__codelineno-13-19"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Catch an error only when handling it, adding useful context, or translating it
+at a layer with that responsibility. Avoid logging and rethrowing the same
+error at multiple layers.</p>
+<h2 id="imports-and-exports">Imports and Exports</h2>
+<h3 id="dont-mix-commonjs-and-es-module-styles">Don't mix CommonJS and ES module styles</h3>
+<p>Use the module style configured for the project consistently. In CommonJS
+modules, use <code>require()</code> and <code>module.exports</code>; dynamic imports may be
+appropriate for an ESM-only dependency.</p>
+<div class="language-javascript highlight"><span class="filename">Use CommonJS consistently</span><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="c1">// Incorrect: ES module syntax in a CommonJS project</span>
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="k">import</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">getParcel</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="kr">from</span><span class="w"> </span><span class="s2">&quot;./parcels.js&quot;</span><span class="p">;</span>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="k">export</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">getParcel</span><span class="w"> </span><span class="p">};</span>
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="kd">const</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">getParcel</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">require</span><span class="p">(</span><span class="s2">&quot;./parcels&quot;</span><span class="p">);</span>
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>
+</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a><span class="nx">module</span><span class="p">.</span><span class="nx">exports</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">getParcel</span><span class="w"> </span><span class="p">};</span>
+</span></code></pre></div>
+<p>Destructure named exports when importing only a few functions, and export only
+the functions or values that other modules need.</p>
+<h2 id="comments-and-documentation">Comments and Documentation</h2>
+<h3 id="explain-intent-not-the-obvious">Explain intent, not the obvious</h3>
+<p>Comments should capture non-obvious reasoning, constraints, or side effects.
+Use JSDoc when a public or complex function needs its parameters or return value
+documented.</p>
+<div class="language-javascript highlight"><span class="filename">Write comments that add context</span><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="c1">// Increment retryCount.</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="nx">retryCount</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="c1">// Correct</span>
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="c1">// This count limits retries after a transient API response.</span>
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="nx">retryCount</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+</span></code></pre></div>
+<h2 id="logging-and-debugging">Logging and Debugging</h2>
+<h3 id="use-the-configured-logger-for-operational-messages">Use the configured logger for operational messages</h3>
+<p>Use the configured logger for errors, warnings, and
+operational messages. Include context that helps diagnose the problem, such as
+IDs and the operation being performed. Don't leave <code>console.log</code> calls in
+committed code for debugging. Intentional human-facing output in a command-line
+script is an exception, but runtime application errors should use the
+configured logger.</p>
+<div class="language-javascript highlight"><span class="filename">Log useful error context</span><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">error</span><span class="p">);</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="nx">logger</span><span class="p">.</span><span class="nx">error</span><span class="p">(</span><span class="s2">&quot;failed to generate .env.example&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a><span class="w">  </span><span class="nx">error</span><span class="o">:</span><span class="w"> </span><span class="nx">error</span><span class="p">.</span><span class="nx">message</span><span class="p">,</span>
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="p">});</span>
+</span></code></pre></div>
+<h2 id="null-undefined-and-optional-values">Null, Undefined, and Optional Values</h2>
+<h3 id="use-optional-chaining-and-nullish-coalescing-for-optional-values">Use optional chaining and nullish coalescing for optional values</h3>
+<p>Prefer <code>??</code> when the fallback should apply only to <code>null</code> or <code>undefined</code>; <code>||</code>
+also replaces valid values such as <code>0</code> and <code>""</code>.</p>
+<div class="language-javascript highlight"><span class="filename">Preserve valid falsy values</span><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">pageSizeWithOr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">requestedPageSize</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="mf">10</span><span class="p">;</span>
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">pageSizeWithNullishFallback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">requestedPageSize</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="mf">10</span><span class="p">;</span>
+</span></code></pre></div>
+<p>Check optional properties before using them. Optional chaining is appropriate
+when an external response may omit an intermediate property. After safely
+reading the value, handle <code>undefined</code> or <code>null</code> explicitly when missing data has
+different meanings.</p>
+<div class="language-javascript highlight"><span class="filename">Safely handle an optional token</span><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="c1">// Correct</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">getToken</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="nx">tokenUrl</span><span class="p">,</span><span class="w"> </span><span class="nx">data</span><span class="p">);</span>
+</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>
+</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">result</span><span class="o">?</span><span class="p">.</span><span class="nx">data</span><span class="o">?</span><span class="p">.</span><span class="nx">Value</span><span class="o">?</span><span class="p">.</span><span class="nx">Token</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a><span class="w">    </span><span class="nx">tokenStore</span><span class="p">.</span><span class="nx">setToken</span><span class="p">(</span><span class="nx">result</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">Value</span><span class="p">.</span><span class="nx">Token</span><span class="p">);</span>
+</span><span id="__span-18-7"><a id="__codelineno-18-7" name="__codelineno-18-7" href="#__codelineno-18-7"></a><span class="w">    </span><span class="k">return</span><span class="p">;</span>
+</span><span id="__span-18-8"><a id="__codelineno-18-8" name="__codelineno-18-8" href="#__codelineno-18-8"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-18-9"><a id="__codelineno-18-9" name="__codelineno-18-9" href="#__codelineno-18-9"></a>
+</span><span id="__span-18-10"><a id="__codelineno-18-10" name="__codelineno-18-10" href="#__codelineno-18-10"></a><span class="w">  </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">CustomError</span><span class="p">(</span><span class="s2">&quot;failed to save token&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;TOKEN_STORE_FAILED&quot;</span><span class="p">);</span>
+</span><span id="__span-18-11"><a id="__codelineno-18-11" name="__codelineno-18-11" href="#__codelineno-18-11"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Optional chaining prevents <code>result</code>, <code>data</code>, or <code>Value</code> from causing an access
+error when they are missing. The <code>if</code> block handles a missing token as a
+meaningful failure. Do not return a fallback token or continue authentication
+after this check fails.</p>
+<div class="language-javascript highlight"><span class="filename">Distinguish undefined and null filter values</span><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="kd">function</span><span class="w"> </span><span class="nx">getWardFilter</span><span class="p">(</span><span class="nx">options</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">options</span><span class="p">.</span><span class="nx">ward</span><span class="w"> </span><span class="o">??</span><span class="w"> </span><span class="nx">ALL_WARDS</span><span class="p">;</span>
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="p">}</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a><span class="kd">function</span><span class="w"> </span><span class="nx">getWardFilter</span><span class="p">(</span><span class="nx">options</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">options</span><span class="p">.</span><span class="nx">ward</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="kc">undefined</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-19-9"><a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nx">ALL_WARDS</span><span class="p">;</span>
+</span><span id="__span-19-10"><a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-19-11"><a id="__codelineno-19-11" name="__codelineno-19-11" href="#__codelineno-19-11"></a>
+</span><span id="__span-19-12"><a id="__codelineno-19-12" name="__codelineno-19-12" href="#__codelineno-19-12"></a><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">options</span><span class="p">.</span><span class="nx">ward</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-19-13"><a id="__codelineno-19-13" name="__codelineno-19-13" href="#__codelineno-19-13"></a><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="nx">UNASSIGNED_WARD</span><span class="p">;</span>
+</span><span id="__span-19-14"><a id="__codelineno-19-14" name="__codelineno-19-14" href="#__codelineno-19-14"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-19-15"><a id="__codelineno-19-15" name="__codelineno-19-15" href="#__codelineno-19-15"></a>
+</span><span id="__span-19-16"><a id="__codelineno-19-16" name="__codelineno-19-16" href="#__codelineno-19-16"></a><span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">options</span><span class="p">.</span><span class="nx">ward</span><span class="p">;</span>
+</span><span id="__span-19-17"><a id="__codelineno-19-17" name="__codelineno-19-17" href="#__codelineno-19-17"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>Use explicit checks when <code>undefined</code> and <code>null</code> mean different things.</p>
+<h2 id="code-reusability-and-maintainability">Code Reusability and Maintainability</h2>
+<h3 id="keep-responsibilities-in-the-appropriate-module">Keep responsibilities in the appropriate module</h3>
+<p>Keep request handling, business rules, and data access in focused modules;
+share a helper when the same logic is needed in more than one place.</p>
+<h2 id="api-integrations-and-http-requests">API Integrations and HTTP Requests</h2>
+<h3 id="configure-http-requests-explicitly">Configure HTTP requests explicitly</h3>
+<p>Keep request parameters and headers in the Axios configuration, set a finite
+timeout for new requests, and let failures reach the appropriate error-handling
+layer.</p>
+<div class="language-javascript highlight"><span class="filename">Pass request data through Axios options</span><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">response</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="sb">`</span><span class="si">${</span><span class="nx">baseUrl</span><span class="si">}</span><span class="sb">/parcels?parcelId=</span><span class="si">${</span><span class="nx">parcelId</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">response</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="sb">`</span><span class="si">${</span><span class="nx">baseUrl</span><span class="si">}</span><span class="sb">/parcels`</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a><span class="w">  </span><span class="nx">params</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">parcelId</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a><span class="w">  </span><span class="nx">timeout</span><span class="o">:</span><span class="w"> </span><span class="mf">10000</span><span class="p">,</span>
+</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a><span class="p">});</span>
+</span></code></pre></div>
+<p>For authenticated requests, use the authorization header or configured client
+pattern already used by the integration. Do not put credentials or tokens in
+URLs.</p>
+<h2 id="configuration-and-environment-variables">Configuration and Environment Variables</h2>
+<h3 id="validate-configuration-before-use">Validate configuration before use</h3>
+<p>Read configuration from the environment and validate required values before
+creating clients.</p>
+<div class="language-javascript highlight"><span class="filename">Validate a required API base URL</span><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">baseUrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">process</span><span class="p">.</span><span class="nx">env</span><span class="p">.</span><span class="nx">API_BASE_URL</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="s2">&quot;https://production.example&quot;</span><span class="p">;</span>
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a><span class="c1">// Correct</span>
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="kd">const</span><span class="w"> </span><span class="nx">baseUrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">process</span><span class="p">.</span><span class="nx">env</span><span class="p">.</span><span class="nx">API_BASE_URL</span><span class="p">;</span>
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">baseUrl</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-21-7"><a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="w">  </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">CustomError</span><span class="p">(</span>
+</span><span id="__span-21-8"><a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a><span class="w">    </span><span class="s2">&quot;API_BASE_URL is not defined&quot;</span><span class="p">,</span>
+</span><span id="__span-21-9"><a id="__codelineno-21-9" name="__codelineno-21-9" href="#__codelineno-21-9"></a><span class="w">    </span><span class="s2">&quot;CONFIGURATION_ERROR&quot;</span><span class="p">,</span>
+</span><span id="__span-21-10"><a id="__codelineno-21-10" name="__codelineno-21-10" href="#__codelineno-21-10"></a><span class="w">  </span><span class="p">);</span>
+</span><span id="__span-21-11"><a id="__codelineno-21-11" name="__codelineno-21-11" href="#__codelineno-21-11"></a><span class="p">}</span>
+</span><span id="__span-21-12"><a id="__codelineno-21-12" name="__codelineno-21-12" href="#__codelineno-21-12"></a>
+</span><span id="__span-21-13"><a id="__codelineno-21-13" name="__codelineno-21-13" href="#__codelineno-21-13"></a><span class="kd">const</span><span class="w"> </span><span class="nx">axiosInstance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">create</span><span class="p">({</span>
+</span><span id="__span-21-14"><a id="__codelineno-21-14" name="__codelineno-21-14" href="#__codelineno-21-14"></a><span class="w">  </span><span class="nx">baseURL</span><span class="o">:</span><span class="w"> </span><span class="nx">baseUrl</span><span class="p">,</span>
+</span><span id="__span-21-15"><a id="__codelineno-21-15" name="__codelineno-21-15" href="#__codelineno-21-15"></a><span class="p">});</span>
+</span></code></pre></div>
+<p>The incorrect example silently supplies a production URL. The correct example
+uses <code>CustomError</code> when <code>API_BASE_URL</code> is missing and
+passes the validated value to Axios as <code>baseURL</code>.</p>
+<h3 id="validate-numeric-environment-values">Validate numeric environment values</h3>
+<p>Parse numeric environment values once when configuration is created. Validate
+the parsed value and its permitted range. Use <code>??</code> when a fallback should apply
+only to missing values; handle empty strings explicitly when they require
+different treatment.</p>
+<h2 id="testing-and-test-automation">Testing and Test Automation</h2>
+<h3 id="mock-external-dependencies">Mock external dependencies</h3>
+<p>Keep tests deterministic by mocking network calls, and verify both successful
+responses and failure behavior.</p>
+<div class="language-javascript highlight"><span class="filename">Test an HTTP integration with a mock</span><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="nx">it</span><span class="p">(</span><span class="s2">&quot;loads a parcel&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">parcel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">getParcel</span><span class="p">(</span><span class="s2">&quot;12345&quot;</span><span class="p">);</span>
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a><span class="w">  </span><span class="nx">expect</span><span class="p">(</span><span class="nx">parcel</span><span class="p">.</span><span class="nx">parcelId</span><span class="p">).</span><span class="nx">toBe</span><span class="p">(</span><span class="s2">&quot;12345&quot;</span><span class="p">);</span>
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a><span class="p">});</span>
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a>
+</span><span id="__span-22-7"><a id="__codelineno-22-7" name="__codelineno-22-7" href="#__codelineno-22-7"></a><span class="c1">// Correct</span>
+</span><span id="__span-22-8"><a id="__codelineno-22-8" name="__codelineno-22-8" href="#__codelineno-22-8"></a><span class="nx">it</span><span class="p">(</span><span class="s2">&quot;returns the parcel from the HTTP response&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-22-9"><a id="__codelineno-22-9" name="__codelineno-22-9" href="#__codelineno-22-9"></a><span class="w">  </span><span class="nx">axios</span><span class="p">.</span><span class="nx">get</span><span class="p">.</span><span class="nx">mockResolvedValueOnce</span><span class="p">({</span>
+</span><span id="__span-22-10"><a id="__codelineno-22-10" name="__codelineno-22-10" href="#__codelineno-22-10"></a><span class="w">    </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">parcelId</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;12345&quot;</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-22-11"><a id="__codelineno-22-11" name="__codelineno-22-11" href="#__codelineno-22-11"></a><span class="w">  </span><span class="p">});</span>
+</span><span id="__span-22-12"><a id="__codelineno-22-12" name="__codelineno-22-12" href="#__codelineno-22-12"></a>
+</span><span id="__span-22-13"><a id="__codelineno-22-13" name="__codelineno-22-13" href="#__codelineno-22-13"></a><span class="w">  </span><span class="k">await</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">getParcel</span><span class="p">(</span><span class="s2">&quot;12345&quot;</span><span class="p">)).</span><span class="nx">resolves</span><span class="p">.</span><span class="nx">toEqual</span><span class="p">({</span>
+</span><span id="__span-22-14"><a id="__codelineno-22-14" name="__codelineno-22-14" href="#__codelineno-22-14"></a><span class="w">    </span><span class="nx">parcelId</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;12345&quot;</span><span class="p">,</span>
+</span><span id="__span-22-15"><a id="__codelineno-22-15" name="__codelineno-22-15" href="#__codelineno-22-15"></a><span class="w">  </span><span class="p">});</span>
+</span><span id="__span-22-16"><a id="__codelineno-22-16" name="__codelineno-22-16" href="#__codelineno-22-16"></a><span class="w">  </span><span class="nx">expect</span><span class="p">(</span><span class="nx">axios</span><span class="p">.</span><span class="nx">get</span><span class="p">).</span><span class="nx">toHaveBeenCalledTimes</span><span class="p">(</span><span class="mf">1</span><span class="p">);</span>
+</span><span id="__span-22-17"><a id="__codelineno-22-17" name="__codelineno-22-17" href="#__codelineno-22-17"></a><span class="p">});</span>
+</span></code></pre></div>
+<h3 id="test-observable-behavior">Test observable behavior</h3>
+<p>Add or update focused tests for behavior changed, including error cases and
+meaningful edge cases.</p>
+<div class="language-javascript highlight"><span class="filename">Assert the behavior of an asynchronous operation</span><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="c1">// Incorrect</span>
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="nx">it</span><span class="p">(</span><span class="s2">&quot;gets a parcel&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="w">  </span><span class="k">await</span><span class="w"> </span><span class="nx">getParcel</span><span class="p">(</span><span class="s2">&quot;12345&quot;</span><span class="p">);</span>
+</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a><span class="p">});</span>
+</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>
+</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a><span class="c1">// Correct</span>
+</span><span id="__span-23-7"><a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a><span class="nx">it</span><span class="p">(</span><span class="s2">&quot;returns the parcel with the requested ID&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-23-8"><a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a><span class="w">  </span><span class="k">await</span><span class="w"> </span><span class="nx">expect</span><span class="p">(</span><span class="nx">getParcel</span><span class="p">(</span><span class="s2">&quot;12345&quot;</span><span class="p">)).</span><span class="nx">resolves</span><span class="p">.</span><span class="nx">toMatchObject</span><span class="p">({</span>
+</span><span id="__span-23-9"><a id="__codelineno-23-9" name="__codelineno-23-9" href="#__codelineno-23-9"></a><span class="w">    </span><span class="nx">parcelId</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;12345&quot;</span><span class="p">,</span>
+</span><span id="__span-23-10"><a id="__codelineno-23-10" name="__codelineno-23-10" href="#__codelineno-23-10"></a><span class="w">  </span><span class="p">});</span>
+</span><span id="__span-23-11"><a id="__codelineno-23-11" name="__codelineno-23-11" href="#__codelineno-23-11"></a><span class="p">});</span>
+</span></code></pre></div>
 
 
 
