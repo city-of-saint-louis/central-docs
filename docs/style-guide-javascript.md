@@ -522,3 +522,61 @@ it("returns the parcel with the requested ID", async () => {
   });
 });
 ```
+
+### Test contracts between services
+
+Where needed, particularly in circumstances where an external API has been
+deemed "untrustworthy", test API interactions as contracts, not as
+incidental implementation details. When a service consumes another service,
+test the consumer's request and response requirements against a shared
+contract. Verify those contracts again against the provider in provider
+contract tests.
+
+Use the team's contract-testing framework, such as Pact or API schema
+validation, and publish and verify contracts in the continuous integration
+pipeline. A contract should describe the fields the consumer uses, required
+request parameters and headers, and the provider's supported success and
+error responses.
+
+```javascript title="Express a consumer/provider interaction as a contract"
+// Incorrect
+axios.get.mockResolvedValueOnce({
+  data: {
+    parcelId: "12345",
+    extraProviderField: "not used by this consumer",
+  },
+});
+
+// Correct
+const parcelContract = {
+  uponReceiving: "a request for parcel 12345",
+  withRequest: {
+    method: "GET",
+    path: "/v1/parcels/12345",
+    headers: { Accept: "application/json" },
+  },
+  willRespondWith: {
+    status: 200,
+    headers: { "Content-Type": "application/json" },
+    body: {
+      parcelId: "12345",
+    },
+  },
+};
+
+await provider.addInteraction(parcelContract);
+await expect(getParcel("12345")).resolves.toEqual({
+  parcelId: "12345",
+});
+```
+
+Keep contracts focused on observable behavior. Do not assert database
+implementation details, internal endpoint URLs that are not part of the public
+API, or undocumented fields a consumer does not require. Review contract
+changes for compatibility; prefer backward-compatible additions and
+coordinate breaking changes across teams and deployments.
+
+Contract tests complement, but do not replace, unit tests, integration tests,
+and end-to-end tests. Unit tests cover local behavior; contract tests catch
+provider/consumer mismatches; integration tests verify the configured pieces
+work together.
