@@ -169,7 +169,7 @@ member instead of repeating a raw string.
 
 ```typescript title="Define allowed values once"
 // Incorrect
-let status: string = "retierd";
+let status: string = "retired";
 
 // Correct
 enum ParcelStatus {
