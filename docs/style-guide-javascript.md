@@ -158,7 +158,6 @@ Give each function one clear responsibility. A function may coordinate multiple
 steps toward the same result, but unrelated tasks or independent reasons to
 change can indicate that responsibilities should be separated into helpers.
 
-
 ## Objects and Arrays
 
 ### Destructure values when it improves clarity
